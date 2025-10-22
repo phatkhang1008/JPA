@@ -34,6 +34,10 @@ public class User implements Serializable {
     private String phone;
     @Column(name = "Role")
     private int role;
+    @Column(name = "reset_token")
+    private String resetToken;
+    @Column(name = "token_expiry")
+    private java.time.LocalDateTime tokenExpiry;
     
 	public int getUserId() {
 		return userId;
@@ -76,6 +80,18 @@ public class User implements Serializable {
 	}
 	public void setRole(int role) {
 		this.role = role;
+	}
+	public String getResetToken() {
+		return resetToken;
+	}
+	public void setResetToken(String resetToken) {
+		this.resetToken = resetToken;
+	}
+	public java.time.LocalDateTime getTokenExpiry() {
+		return tokenExpiry;
+	}
+	public void setTokenExpiry(java.time.LocalDateTime tokenExpiry) {
+		this.tokenExpiry = tokenExpiry;
 	}
 }
 

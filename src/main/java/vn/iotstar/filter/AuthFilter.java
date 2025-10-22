@@ -20,9 +20,9 @@ public class AuthFilter implements Filter {
         String uri = req.getRequestURI();
 
         //  Cho phép truy cập các trang public 
-        if (uri.contains("/login") || uri.contains("/register") || uri.contains("/home"))
+        if (uri.contains("/login") || uri.contains("/register") || uri.contains("/home") || uri.contains("/forgot-password") || uri.contains("/reset-password"))
         	
-         /*       || uri.contains("/forgot") || uri.contains("/reset")
+         /*    
                 || uri.endsWith(".css") || uri.endsWith(".js") 
                 || uri.endsWith(".jpg") || uri.endsWith(".png")) */ // 
         {

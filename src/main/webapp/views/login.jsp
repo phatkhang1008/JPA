@@ -22,6 +22,10 @@
 						<c:if test="${not empty error}">
 							<div class="alert alert-danger text-center mt-3">${error}</div>
 						</c:if>
+						<c:if test="${not empty sessionScope.message}">
+						    <div class="alert alert-success text-center">${sessionScope.message}</div>
+						    <c:remove var="message" scope="session"/>
+						</c:if>
 
 						<form action="${pageContext.request.contextPath}/login" method="post">
 							<div class="mb-3 input-group">

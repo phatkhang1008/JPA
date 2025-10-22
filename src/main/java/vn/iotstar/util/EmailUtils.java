@@ -4,12 +4,12 @@ import java.util.Properties;
 import jakarta.mail.*;
 import jakarta.mail.internet.*;
 
-public class MailUtil {
+public class EmailUtils {
 
     public static void sendMail(String to, String subject, String body) throws MessagingException {
         // Cấu hình SMTP server (ví dụ dùng Gmail)
-        final String from = "your-email@gmail.com";     // Email của bạn
-        final String password = "your-app-password";    // App password (không dùng mật khẩu gmail thường)
+        final String from = "phatkhang1008@gmail.com";     // Email của bạn
+        final String password = "mpuw xmux emlz oxmm";    // App password (không dùng mật khẩu gmail thường)
 
         Properties props = new Properties();
         props.put("mail.smtp.auth", "true");
